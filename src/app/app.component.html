@@ -1,0 +1,58 @@
+<div class="app-container">
+  <!-- Header -->
+  <app-header (toggleSidenav)="onToggleSidenav()"></app-header>
+
+  <!-- Sidebar et Content -->
+  <mat-sidenav-container class="sidenav-container">
+    <!-- Sidebar -->
+    <mat-sidenav #sidenav mode="side" opened="true" class="sidenav">
+      <div class="sidebar-header">
+        <div class="logo-container">
+          <mat-icon class="logo-icon">eco</mat-icon>
+          <span class="app-name">EcoAlert</span>
+        </div>
+      </div>
+
+      <mat-nav-list class="nav-list">
+        <a mat-list-item routerLink="/capteurs" routerLinkActive="active" class="nav-item">
+          <mat-icon class="nav-icon">sensors</mat-icon>
+          <span class="nav-text">Capteurs</span>
+        </a>
+        
+        <a mat-list-item routerLink="/geolocalisation" routerLinkActive="active" class="nav-item">
+          <mat-icon class="nav-icon">location_on</mat-icon>
+          <span class="nav-text">Géolocalisation</span>
+        </a>
+        
+        <a mat-list-item routerLink="/alertnotification" routerLinkActive="active" class="nav-item">
+          <mat-icon class="nav-icon">notifications</mat-icon>
+          <span class="nav-text">Alertes</span>
+          <span class="notification-badge">3</span>
+        </a>
+        
+        <a mat-list-item routerLink="/feedback" routerLinkActive="active" class="nav-item">
+          <mat-icon class="nav-icon">feedback</mat-icon>
+          <span class="nav-text">Feedback</span>
+        </a>
+        
+        <a mat-list-item routerLink="/reaction" routerLinkActive="active" class="nav-item">
+          <mat-icon class="nav-icon">thumb_up</mat-icon>
+          <span class="nav-text">Réactions</span>
+        </a>
+      </mat-nav-list>
+
+      <div class="sidebar-footer">
+        <button mat-raised-button color="accent" class="action-btn">
+          <mat-icon>add_alert</mat-icon>
+          Nouvelle Alerte
+        </button>
+      </div>
+    </mat-sidenav>
+
+    <!-- Contenu principal -->
+    <mat-sidenav-content class="main-content">
+      <!-- Le contenu de vos pages s'affichera ici -->
+      <router-outlet></router-outlet>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+</div>

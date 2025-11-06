@@ -1,0 +1,14 @@
+mat-nav-list {
+  width: 250px;
+  background-color: #2e7d32; /* Vert Eco Alert */
+  height: 100vh;
+  color: white;
+}
+
+mat-list-item {
+  color: white;
+}
+
+mat-list-item.active {
+  background-color: #1b5e20;
+}

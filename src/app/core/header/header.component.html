@@ -1,0 +1,54 @@
+<mat-toolbar class="header-toolbar">
+  <div class="header-content">
+    <div class="left-section">
+      <button mat-icon-button (click)="onToggleSidenav()" class="menu-btn">
+        <mat-icon>menu</mat-icon>
+      </button>
+      <div class="breadcrumb">
+        <span class="page-title">Tableau de Bord</span>
+        <mat-icon>chevron_right</mat-icon>
+        <span class="current-page">Aperçu</span>
+      </div>
+    </div>
+
+    <div class="center-section">
+      <span class="app-title">Eco Alert Dashboard</span>
+    </div>
+
+    <div class="right-section">
+      <button mat-icon-button class="header-btn">
+        <mat-icon>search</mat-icon>
+      </button>
+
+      <button mat-icon-button class="header-btn">
+        <mat-icon matBadge="5" matBadgeColor="warn">notifications</mat-icon>
+      </button>
+
+      <div class="user-profile">
+        <button mat-button [matMenuTriggerFor]="userMenu" class="profile-btn">
+          <div class="avatar-container">
+            <mat-icon class="avatar-icon">account_circle</mat-icon>
+          </div>
+          <span class="user-name">Admin</span>
+          <mat-icon>arrow_drop_down</mat-icon>
+        </button>
+
+        <mat-menu #userMenu="matMenu" class="user-menu">
+          <button mat-menu-item>
+            <mat-icon>person</mat-icon>
+            <span>Mon Profil</span>
+          </button>
+          <button mat-menu-item>
+            <mat-icon>settings</mat-icon>
+            <span>Paramètres</span>
+          </button>
+          <mat-divider></mat-divider>
+          <button mat-menu-item>
+            <mat-icon>logout</mat-icon>
+            <span>Déconnexion</span>
+          </button>
+        </mat-menu>
+      </div>
+    </div>
+  </div>
+</mat-toolbar>
